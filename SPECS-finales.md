@@ -24,7 +24,9 @@ Préparer l'arrivée d'un nouveau collaborateur mobilise plusieurs actions dispe
 - Gestion des conflits concurrents (deux managers qui soumettent des intentions en même temps sur le même collaborateur).
 
 ## Schéma d'architecture
+
 <img width="1580" height="950" alt="architecture" src="https://github.com/user-attachments/assets/fe44fbe3-8be3-4bcf-a619-b5bf5d7629f3" />
+
 # Outils de l'agent
 
 Deux catégories : les **tools exposés au LLM** (ceux que l'agent peut choisir d'inclure dans un plan), et les **outils internes** (utilisés par le backend pour orchestrer, mais jamais proposés au LLM comme actions du plan).
@@ -68,7 +70,8 @@ Chaque tool ci-dessus a une fonction de compensation associée (voir plus bas), 
 
 
 - **Hugo** : cœur de l'agent — planificateur (intention → plan), exécuteur, gestion de l'idempotence, journal d'audit et logique d'annulation.
-- **Laurent** : interface d'approbation, implémentation des 4 tools mockés (tracker, DB, mailbox, document), script de démo et jeu de données de test.
+- **Laurent** : interface d'approbation, connexions Agent, génération requête, génération du PDF, intégration Github Issues, intégration MailHog.
+- Ensemble : validation du docker compose (priorité), du contrat d'interface API (priorité), jeu de données de test
 - Point de synchronisation prévu à chaque fin de palier pour vérifier l'intégration des deux parties.
 
 # Happy path — démo finale (6 étapes)
