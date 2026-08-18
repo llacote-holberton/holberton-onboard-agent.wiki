@@ -25,7 +25,7 @@ Préparer l'arrivée d'un nouveau collaborateur mobilise plusieurs actions dispe
 
 ## Schéma d'architecture
 <img width="1580" height="950" alt="architecture" src="https://github.com/user-attachments/assets/fe44fbe3-8be3-4bcf-a619-b5bf5d7629f3" />
-# Tools
+## Tools
 
 ```
 def create_onboarding_issue(employee_name: str, start_date: date, checklist: list[str]) -> IssueRef:
