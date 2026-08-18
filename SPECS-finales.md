@@ -70,7 +70,13 @@ def delete_employee_record(employee: EmployeeRef) -> bool: ...
 def remove_handbook(document: DocumentRef) -> bool: ...
 def remove_calendar_event(event: EventRef) -> bool: ...
 
+## Partage du travail
 
+*(à remplir avec ton binôme — exemple de répartition à adapter)*
+
+- **Hugo** : cœur de l'agent — planificateur (intention → plan), exécuteur, gestion de l'idempotence, journal d'audit et logique d'annulation.
+- **Laurent** : interface d'approbation, implémentation des 4 tools mockés (tracker, DB, mailbox, document), script de démo et jeu de données de test.
+- Point de synchronisation prévu à chaque fin de palier pour vérifier l'intégration des deux parties.
 
 
 
