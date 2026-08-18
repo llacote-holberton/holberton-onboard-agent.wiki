@@ -23,6 +23,10 @@ Préparer l'arrivée d'un nouveau collaborateur mobilise plusieurs actions dispe
 - Génération de contenu juridique ou contractuel réel (contrat de travail, NDA) — les documents générés sont des gabarits factices, non opposables
 - Gestion réelle de la paie, des accès systèmes (Active Directory, badges) ou du matériel physique
 
+## Schéma d'architecture
+
+<img width="155" height="150" alt="architecture_bras_onboarding_ollama_mcp" src="https://github.com/user-attachments/assets/9b947675-b486-41c3-a296-71209e80b899" />
+
 # Tools
 
 ```
