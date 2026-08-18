@@ -63,4 +63,17 @@ def undo_last_action(action_id: str) -> bool:
     # side effect: OUI
 
 
-FIXME AJOUTER LES ACTIONS 'INVERSES'
+Outils internes non exposés
+
+def close_onboarding_issue(issue: IssueRef) -> bool: ...
+def delete_employee_record(employee: EmployeeRef) -> bool: ...
+def remove_handbook(document: DocumentRef) -> bool: ...
+def remove_calendar_event(event: EventRef) -> bool: ...
+
+
+
+
+
+RESSOURCES
+
+ https://claude.ai/chat/8be67db4-0fd0-4632-8352-3baab1472190
