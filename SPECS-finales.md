@@ -25,8 +25,7 @@ Préparer l'arrivée d'un nouveau collaborateur mobilise plusieurs actions dispe
 
 ## Schéma d'architecture
 
-<img width="655" height="650" alt="architecture_bras_onboarding_ollama_mcp" src="https://github.com/user-attachments/assets/022e1c43-645f-4777-9ee6-61270f8e7df3" />
-
+<img width="1580" height="950" alt="architecture" src="https://github.com/user-attachments/assets/fe44fbe3-8be3-4bcf-a619-b5bf5d7629f3" />
 
 # Tools
 
@@ -77,7 +76,6 @@ def remove_calendar_event(event: EventRef) -> bool: ...
 
 ## Partage du travail
 
-*(à remplir avec ton binôme — exemple de répartition à adapter)*
 
 - **Hugo** : cœur de l'agent — planificateur (intention → plan), exécuteur, gestion de l'idempotence, journal d'audit et logique d'annulation.
 - **Laurent** : interface d'approbation, implémentation des 4 tools mockés (tracker, DB, mailbox, document), script de démo et jeu de données de test.
