@@ -24,9 +24,7 @@ Préparer l'arrivée d'un nouveau collaborateur mobilise plusieurs actions dispe
 - Gestion réelle de la paie, des accès systèmes (Active Directory, badges) ou du matériel physique
 
 ## Schéma d'architecture
-
 <img width="1580" height="950" alt="architecture" src="https://github.com/user-attachments/assets/fe44fbe3-8be3-4bcf-a619-b5bf5d7629f3" />
-
 # Tools
 
 ```
