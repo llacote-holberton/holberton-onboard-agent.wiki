@@ -55,6 +55,6 @@ Flux : **Utilisateur → Agent (planificateur) → Interface d'approbation → A
 
 *(à remplir avec ton binôme — exemple de répartition à adapter)*
 
-- **Personne A** : cœur de l'agent — planificateur (intention → plan), exécuteur, gestion de l'idempotence, journal d'audit et logique d'annulation.
-- **Personne B** : interface d'approbation, implémentation des 4 tools mockés (tracker, DB, mailbox, document), script de démo et jeu de données de test.
+- **Hugo** : cœur de l'agent — planificateur (intention → plan), exécuteur, gestion de l'idempotence, journal d'audit et logique d'annulation.
+- **Laurent** : interface d'approbation, implémentation des 4 tools mockés (tracker, DB, mailbox, document), script de démo et jeu de données de test.
 - Point de synchronisation prévu à chaque fin de palier pour vérifier l'intégration des deux parties.
