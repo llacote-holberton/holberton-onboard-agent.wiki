@@ -25,7 +25,7 @@ Préparer l'arrivée d'un nouveau collaborateur mobilise plusieurs actions dispe
 
 ## Schéma d'architecture
 
-<img width="455" height="450" alt="architecture_bras_onboarding_ollama_mcp" src="https://github.com/user-attachments/assets/022e1c43-645f-4777-9ee6-61270f8e7df3" />
+<img width="655" height="650" alt="architecture_bras_onboarding_ollama_mcp" src="https://github.com/user-attachments/assets/022e1c43-645f-4777-9ee6-61270f8e7df3" />
 
 
 # Tools
